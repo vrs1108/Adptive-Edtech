@@ -1,0 +1,20 @@
+1.project architecture overview
+Frontend (user interface)
+streamlit(Frontend)
+Learner dashboard
+personalized course viewer
+adaptive quiz and feedback interface
+
+Backend API:
+fastapi
+Learner activity tracking
+performance data processing
+recommendation engine
+adaptive content delivery API
+feedback submission and NLP analysis
+
+AI & ML engine:
+hugging face transformers for NLP
+custom ML models for Learner profiling and assement prediction
+LLMs (openAI / hugging Face ) for personalized Learning paths and dynamic
+feedback
